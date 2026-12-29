@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "channel": "stable",
+  "name": "Brifel v1.0.0",
+  "published_at": "2026-12-28T15:33:08Z",
+  "publishedAt": "2026-12-28T15:33:08Z",
+  "minimum_supported_version": "1.0.0",
+  "mandatory": false,
+  "release_notes": "Brifel v1.0.0 (macOS Apple Silicon) with embedded Pronunciada runtime and q4 acoustic model.",
+  "notes": "Brifel v1.0.0 (macOS Apple Silicon) with embedded Pronunciada runtime and q4 acoustic model.",
+  "platforms": {
+    "darwin-arm64": {
+      "download_url": "https://github.com/brifel/brifel-releases/releases/download/v1.0.0/brifel-1.0.0-darwin-arm64.app.zip",
+      "installer_url": "https://github.com/brifel/brifel-releases/releases/download/v1.0.0/brifel-1.0.0-darwin-arm64.dmg",
+      "sha256": "bbc6ea4987d775e2ca50df27cdfd83351e7e24d78fcd9d7ba5f0a8439033044f",
+      "installer_sha256": "0875392cd864d6dcc2a030b03d9ad2ebdf83540aa35b77cd0dd779308c554d02",
+      "filename": "brifel-1.0.0-darwin-arm64.app.zip",
+      "installer_filename": "brifel-1.0.0-darwin-arm64.dmg",
+      "size": 120819678
+    }
+  },
+  "artifacts": [
+    {
+      "platform": "darwin",
+      "arch": "arm64",
+      "url": "https://github.com/brifel/brifel-releases/releases/download/v1.0.0/brifel-1.0.0-darwin-arm64.app.zip",
+      "filename": "brifel-1.0.0-darwin-arm64.app.zip",
+      "filetype": "zip",
+      "size": 120819678,
+      "digestAlgo": "sha256",
+      "digest": "u8bqSYfXdeLKUN8nzf2DNR5+JNePzZ17pfCoQ5AzBE8=",
+      "sha256": "bbc6ea4987d775e2ca50df27cdfd83351e7e24d78fcd9d7ba5f0a8439033044f"
+    }
+  ]
+}
